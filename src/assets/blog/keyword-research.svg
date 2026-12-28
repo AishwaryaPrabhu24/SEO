@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="60" y1="15" x2="652" y2="369" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF3FF"/><stop offset="1" stop-color="#F8FAFF"/>
+    </linearGradient>
+    <filter id="shadow" x="91" y="37" width="537" height="312" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1D4ED8" flood-opacity=".12"/>
+    </filter>
+  </defs>
+  <rect width="720" height="380" rx="22" fill="url(#bg)"/>
+  <circle cx="565" cy="80" r="39" fill="#DBEAFE"/><circle cx="143" cy="300" r="27" fill="#DBEAFE"/>
+  <g filter="url(#shadow)">
+    <rect x="125" y="62" width="470" height="257" rx="17" fill="white"/>
+    <rect x="125.75" y="62.75" width="468.5" height="255.5" rx="16.25" stroke="#CFE0F7" stroke-width="1.5"/>
+    <rect x="157" y="92" width="406" height="48" rx="13" fill="#F8FAFC" stroke="#DBEAFE" stroke-width="1.5"/>
+    <circle cx="183" cy="116" r="9" stroke="#2563EB" stroke-width="3"/><path d="m190 123 8 8" stroke="#2563EB" stroke-width="3" stroke-linecap="round"/>
+    <rect x="211" y="111" width="150" height="9" rx="4.5" fill="#94A3B8"/>
+    <rect x="158" y="163" width="235" height="12" rx="6" fill="#172554"/>
+    <rect x="158" y="190" width="356" height="7" rx="3.5" fill="#E2E8F0"/>
+    <rect x="158" y="207" width="310" height="7" rx="3.5" fill="#E2E8F0"/>
+    <rect x="158" y="236" width="404" height="51" rx="11" fill="#F1F7FF"/>
+    <circle cx="185" cy="261" r="10" fill="#BFDBFE"/><rect x="208" y="253" width="111" height="7" rx="3.5" fill="#64748B"/><rect x="208" y="266" width="210" height="6" rx="3" fill="#CBD5E1"/>
+    <circle cx="459" cy="243" r="42" fill="#DBEAFE" fill-opacity=".9"/>
+    <circle cx="451" cy="235" r="19" fill="white" stroke="#2563EB" stroke-width="7"/>
+    <path d="m466 250 23 23" stroke="#2563EB" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="451" cy="235" r="7" fill="#93C5FD"/>
+  </g>
+</svg>
