@@ -1,0 +1,3 @@
+import ClassifiedLocationPage from "./ClassifiedLocationPage";
+import { verifiedClassifiedSites } from "../data/malaysiaClassifiedSites";
+export default function MalaysiaClassified({ category }) { return <ClassifiedLocationPage category={category} page={{ slug:"malaysia-classified",name:"Malaysia Classified",location:"Malaysia",published:"January 10, 2026",pageSize:25,verifiedClassifiedSites,introduction:"Malaysia classified websites and marketplaces can help individuals and businesses list products, services, property, jobs, vehicles, and local offers. Select a platform that supports the relevant Malaysian location and category, then check current listing costs, account requirements, and moderation policies." }} />; }

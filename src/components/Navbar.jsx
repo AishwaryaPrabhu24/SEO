@@ -15,9 +15,10 @@ function Navbar() {
   const links = [
     { name: "Home", href: "/" },
     { name: "Resources", href: "/resources"},
-    { name: "Categories", href: "/categories" },
     { name: "SEO Tools", href: "/tools"},
     { name: "Blog", href: "/blog" },
+    { name: "Privacy Policy", href: "/privacy-policy" },
+    { name: "Advertise With Us", href: "/advertise-with-us" },
     { name: "About", href: "/about" },
     { name: "Contact", href: "/contact" },
   ];
@@ -50,7 +51,6 @@ function Navbar() {
               onClick={closeMenu}
             >
               {link.name}
-              {link.dropdown && <ChevronDown size={14} />}
             </Link>
           ))}
 

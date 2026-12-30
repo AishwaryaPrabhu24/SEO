@@ -1,0 +1,3 @@
+import ClassifiedLocationPage from "./ClassifiedLocationPage";
+import { verifiedClassifiedSites } from "../data/chennaiClassifiedSites";
+export default function ChennaiClassified({ category }) { return <ClassifiedLocationPage category={category} page={{ slug:"chennai-classified",name:"Chennai Classified",location:"Chennai and the surrounding region",published:"January 9, 2026",pageSize:25,verifiedClassifiedSites,introduction:"Chennai classified websites help individuals, sellers, businesses, property owners, employers, and service providers promote products and services to audiences in Chennai. Relevant listings cover local offers, property, jobs, vehicles, and services, and may help people discover businesses and offers in the area." }} />; }

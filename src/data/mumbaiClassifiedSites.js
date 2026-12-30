@@ -1,0 +1,178 @@
+export const verifiedClassifiedSites = [
+  {
+    "id": "mumbai-1",
+    "serialNumber": 1,
+    "month": "Jan-26",
+    "verificationDate": "2026-12-29",
+    "verificationStatus": "Verified",
+    "registrationRequired": "Yes",
+    "approvalType": "Post Ad; category limits and optional paid promotion vary",
+    "url": "https://www.olx.in/",
+    "websiteName": "OLX India",
+    "category": "General Mumbai classifieds",
+    "submissionType": "Free and Paid"
+  },
+  {
+    "id": "mumbai-2",
+    "serialNumber": 2,
+    "month": "Jan-26",
+    "verificationDate": "2026-12-29",
+    "verificationStatus": "Verified",
+    "registrationRequired": "Yes",
+    "approvalType": "Post Free Ad; policy review and paid promotion may apply",
+    "url": "https://www.quikr.com/",
+    "websiteName": "Quikr",
+    "category": "General Mumbai classifieds",
+    "submissionType": "Free and Paid"
+  },
+  {
+    "id": "mumbai-4",
+    "serialNumber": 3,
+    "month": "Jan-26",
+    "verificationDate": "2026-12-29",
+    "verificationStatus": "Verified",
+    "registrationRequired": "Yes",
+    "approvalType": "Post Your Requirement flow; moderation may apply",
+    "url": "https://www.clickindia.com/",
+    "websiteName": "ClickIndia",
+    "category": "General Mumbai classifieds",
+    "submissionType": "Free"
+  },
+  {
+    "id": "mumbai-5",
+    "serialNumber": 4,
+    "month": "Jan-26",
+    "verificationDate": "2026-12-29",
+    "verificationStatus": "Verified",
+    "registrationRequired": "Yes",
+    "approvalType": "Free local ad flow; account and platform rules apply",
+    "url": "https://www.locanto.org/",
+    "websiteName": "Locanto India",
+    "category": "General Mumbai classifieds",
+    "submissionType": "Free"
+  },
+  {
+    "id": "mumbai-6",
+    "serialNumber": 5,
+    "month": "Dec-26",
+    "verificationDate": "2026-12-29",
+    "verificationStatus": "Verified",
+    "registrationRequired": "Yes",
+    "approvalType": "Owner/agent/builder listing; review may apply",
+    "url": "https://housing.com/",
+    "websiteName": "Housing.com",
+    "category": "Mumbai property and rentals",
+    "submissionType": "Free and Paid"
+  },
+  {
+    "id": "mumbai-7",
+    "serialNumber": 6,
+    "month": "Dec-26",
+    "verificationDate": "2026-12-29",
+    "verificationStatus": "Verified",
+    "registrationRequired": "Yes",
+    "approvalType": "Free and paid property packages; verification may apply",
+    "url": "https://www.magicbricks.com/",
+    "websiteName": "Magicbricks",
+    "category": "Mumbai property and rentals",
+    "submissionType": "Free and Paid"
+  },
+  {
+    "id": "mumbai-8",
+    "serialNumber": 7,
+    "month": "Dec-26",
+    "verificationDate": "2026-12-29",
+    "verificationStatus": "Verified",
+    "registrationRequired": "Yes",
+    "approvalType": "Owner listing flow; optional paid services",
+    "url": "https://www.nobroker.in/",
+    "websiteName": "NoBroker",
+    "category": "Mumbai property and rentals",
+    "submissionType": "Free and Paid"
+  },
+  {
+    "id": "mumbai-9",
+    "serialNumber": 8,
+    "month": "Dec-26",
+    "verificationDate": "2026-12-29",
+    "verificationStatus": "Verified",
+    "registrationRequired": "Yes",
+    "approvalType": "Seller and vehicle checks; paid options may apply",
+    "url": "https://www.carwale.com/",
+    "websiteName": "CarWale",
+    "category": "Mumbai vehicle listings",
+    "submissionType": "Free and Paid"
+  },
+  {
+    "id": "mumbai-10",
+    "serialNumber": 9,
+    "month": "Dec-26",
+    "verificationDate": "2026-12-29",
+    "verificationStatus": "Verified",
+    "registrationRequired": "Yes",
+    "approvalType": "Vehicle and seller verification may apply",
+    "url": "https://www.cardekho.com/",
+    "websiteName": "CarDekho",
+    "category": "Mumbai vehicle listings",
+    "submissionType": "Free and Paid"
+  },
+  {
+    "id": "mumbai-11",
+    "serialNumber": 10,
+    "month": "Dec-26",
+    "verificationDate": "2026-12-29",
+    "verificationStatus": "Verified",
+    "registrationRequired": "Yes",
+    "approvalType": "Phone verification and listing review may apply",
+    "url": "https://www.bikewale.com/addUsedBikes/",
+    "websiteName": "BikeWale",
+    "category": "Mumbai vehicle listings",
+    "submissionType": "Free"
+  },
+  {
+    "id": "mumbai-12",
+    "serialNumber": 11,
+    "month": "Dec-26",
+    "verificationDate": "2026-12-29",
+    "verificationStatus": "Verified",
+    "registrationRequired": "Yes",
+    "approvalType": "Employer account and review; sponsored options available",
+    "url": "https://in.indeed.com/hire/post-job?co=IN",
+    "websiteName": "Indeed India",
+    "category": "Mumbai jobs and recruitment",
+    "submissionType": "Free and Paid"
+  },
+  {
+    "id": "mumbai-13",
+    "serialNumber": 12,
+    "month": "Dec-26",
+    "verificationDate": "2026-12-29",
+    "verificationStatus": "Verified",
+    "registrationRequired": "Yes",
+    "approvalType": "Employer account, city selection, and review over a call",
+    "url": "https://www.apna.co/employer",
+    "websiteName": "Apna Employer",
+    "category": "Mumbai jobs and recruitment",
+    "submissionType": "Paid"
+  },
+  {
+    "id": "mumbai-14",
+    "serialNumber": 13,
+    "month": "Dec-26",
+    "verificationDate": "2026-12-29",
+    "verificationStatus": "Verified",
+    "registrationRequired": "Yes",
+    "approvalType": "Employer posting and paid plan flow",
+    "url": "https://www.workindia.in/post-vacancy/",
+    "websiteName": "WorkIndia",
+    "category": "Mumbai jobs and recruitment",
+    "submissionType": "Paid"
+  },
+  { "id":"mumbai-research-1", "serialNumber":14, "month":"Dec-26", "verificationDate":"2026-12-29", "verificationStatus":"Verified", "registrationRequired":"Yes", "approvalType":"Create free account, select city, and post; platform moderation policy applies", "url":"https://myadsindia.com/post-free-ad", "websiteName":"MyAdsIndia", "category":"Mumbai buy-and-sell, property, jobs, and services", "submissionType":"Free" },
+  { "id":"mumbai-research-2", "serialNumber":15, "month":"Dec-26", "verificationDate":"2026-12-29", "verificationStatus":"Verified", "registrationRequired":"Yes", "approvalType":"Post Ad flow; account and platform rules apply", "url":"https://india.ads4me.com/ads/create", "websiteName":"ADS4ME India", "category":"Mumbai classifieds and marketplace", "submissionType":"Free" }
+];
+
+export const generalClassifiedSites = verifiedClassifiedSites.filter((site) => /classified|marketplace|listing/i.test(site.category ?? ""));
+export const paidClassifiedSites = verifiedClassifiedSites.filter((site) => /paid/i.test(site.submissionType ?? ""));
+export const pendingVerificationSites = [];
+export const unavailableSites = [];

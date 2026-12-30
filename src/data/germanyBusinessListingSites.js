@@ -1,0 +1,33 @@
+const verificationDate = "2026-12-29";
+
+export const verifiedBusinessListingSites = [
+  { id: "de-gelbeseiten", name: "Gelbe Seiten", url: "https://www.gelbeseiten.de/", submissionUrl: "https://www.gelbeseiten.de/eintragsservice/", verificationSource: "https://www.gelbeseiten.de/eintragsservice/?step=1", country: "Germany", coverage: "Germany", listingType: "National business directory", freeListing: "Free basic profile; paid upgrades", accountRequired: "Yes; email and phone verification", submissionStatus: "Verified", notes: "The current owner form creates a profile across Gelbe Seiten, Das Telefonbuch and Das Örtliche. It asks for business details and confirms email and phone; the basic entry is free. This bundled profile is counted once here.", verificationDate },
+  { id: "de-cylex", name: "Cylex Germany", url: "https://www.cylex.de/", submissionUrl: "https://www.cylex.de/", verificationSource: "https://web2.cylex.de/Homepage/faq.htm", country: "Germany", coverage: "Germany", listingType: "National local business directory", freeListing: "Free basic profile; paid premium options", accountRequired: "Business account; details vary by route", submissionStatus: "Verified", notes: "Cylex Germany invites businesses to register and says creating/managing a business page is free; paid premium visibility products are optional.", verificationDate },
+  { id: "de-branchenbuch", name: "BranchenbuchDeutschland.de", url: "https://www.branchenbuchdeutschland.de/", submissionUrl: "https://www.branchenbuchdeutschland.de/", verificationSource: "https://web.branchenbuchdeutschland.de/", country: "Germany", coverage: "Germany", listingType: "National business directory", freeListing: "Free listing advertised", accountRequired: "Yes; business email and account", submissionStatus: "Verified", notes: "The provider advertises a free company entry, owner account editing and a web address field. Its registration form requests company details and an email from the business imprint.", verificationDate },
+  { id: "de-hotfrog", name: "Hotfrog Germany", url: "https://www.hotfrog.de/", submissionUrl: "https://www.hotfrog.de/", verificationSource: "https://www.hotfrog.de/", country: "Germany", coverage: "Germany", listingType: "Local business directory", freeListing: "Free basic profile; paid promotion may be offered", accountRequired: "Yes; email/account and owner checks", submissionStatus: "Verified", notes: "The Germany directory offers a company-add path. Hotfrog help describes account/email confirmation and ownership verification; confirm current plan details in the submission flow.", verificationDate },
+  { id: "de-finderr", name: "Finderr", url: "https://www.finderr.de/", submissionUrl: "https://www.finderr.de/", verificationSource: "https://www.finderr.de/Nutzungsbedingungen", country: "Germany", coverage: "Germany", listingType: "Local company directory and review platform", freeListing: "Not stated", accountRequired: "Not stated", submissionStatus: "Verified", notes: "Current terms say records can be submitted by companies themselves as well as public sources and partners. The reviewed terms do not establish price, owner verification or the exact submission form, so these are not asserted.", verificationDate },
+  { id: "de-klickit", name: "KLICK-IT", url: "https://www.klick-it.de/", submissionUrl: "https://www.klick-it.de/info/firmeneintrag/", verificationSource: "https://www.klick-it.de/info/firmeneintrag/", country: "Germany", coverage: "Germany; fixed business location required", listingType: "Business directory and web directory", freeListing: "Free business profile; paid visibility/link options", accountRequired: "Not stated", submissionStatus: "Verified", notes: "The provider describes a Germany business directory and says companies can publish a permanent free business profile with location, hours, map and images. It also offers separate paid visibility options.", verificationDate },
+].map((site, index) => ({ ...site, serialNumber: index + 1, month: "Dec-26" }));
+
+export const originalCandidateAudit = [
+  ["https://www.webwiki.de/", "Excluded", "General website directory; current business owner submission or claim flow was not confirmed."],
+  ["https://city-map.com/de", "Excluded", "The Germany page could not be verified as an active owner-submission route."],
+  ["https://www.finderr.de/", "Retained", "Current terms explicitly recognize records submitted by companies; pricing and exact verification steps are not stated."],
+  ["https://www.marktplatz-mittelstand.de/", "Excluded", "Current owner listing submission and available plan were not confirmed in the reviewed evidence."],
+  ["http://www.branchen-info.net/", "Excluded", "Could not verify current operation and a working owner listing flow."],
+  ["https://www.branchenbuchdeutschland.de/", "Retained", "Current Germany registration pages advertise free company listing and owner account editing."],
+  ["https://deutscheshoponline.com/", "Excluded", "Shop/website directory type and current owner submission were not verified."],
+  ["https://www.dialo.de/", "Excluded", "The platform states that the portal has been discontinued."],
+  ["http://www.frag-christel.de/", "Excluded", "Could not verify current operation or a genuine business listing submission facility."],
+  ["https://www.misterwhat.de/", "Excluded", "Active directory pages were found, but current owner submission or claim functionality was not established."],
+  ["https://dir.web.de/", "Excluded", "General web directory; no current Germany business profile submission route confirmed."],
+  ["https://www.branchenorte.de/", "Excluded", "A current submission path could not be inspected or independently verified."],
+  ["http://en.webverzeichnis-webkatalog.de/", "Excluded", "General web directory and current business-owner listing flow not verified."],
+  ["https://www.gelbeseiten.de/", "Retained", "Official entry service supports a free owner-created profile with email and phone verification."],
+  ["https://www.hotfrog.de/", "Retained", "Active German directory with add-business flow and provider account/owner checks."],
+].map(([url, status, reason]) => ({ url, status, reason }));
+
+export const additionalDirectoryAudit = [
+  { url: "https://www.cylex.de/", status: "Retained", reason: "Current German directory invites business registration and documents free standard listings with paid optional upgrades." },
+  { url: "https://www.klick-it.de/info/firmeneintrag/", status: "Retained", reason: "Provider documents a free owner-published German business profile and paid optional visibility." },
+];

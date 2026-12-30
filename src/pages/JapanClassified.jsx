@@ -1,0 +1,3 @@
+import ClassifiedLocationPage from "./ClassifiedLocationPage";
+import { verifiedClassifiedSites } from "../data/japanClassifiedSites";
+export default function JapanClassified({ category }) { return <ClassifiedLocationPage category={category} page={{ slug:"japan-classified",name:"Japan Classified",location:"Japan",published:"January 10, 2026",pageSize:25,verifiedClassifiedSites,introduction:"Relevant classified websites and marketplaces can help individuals and businesses promote products, services, properties, jobs, and other listings in Japan. Choose platforms with confirmed Japan coverage and check their current posting, account, pricing, and review requirements." }} />; }

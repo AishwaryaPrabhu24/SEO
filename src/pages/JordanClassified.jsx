@@ -1,0 +1,3 @@
+import ClassifiedLocationPage from "./ClassifiedLocationPage";
+import { verifiedClassifiedSites } from "../data/jordanClassifiedSites";
+export default function JordanClassified({ category }) { return <ClassifiedLocationPage category={category} page={{ slug:"jordan-classified",name:"Jordan Classified",location:"Jordan",published:"January 10, 2026",pageSize:25,verifiedClassifiedSites,introduction:"Jordan classified websites can help people and businesses promote products, services, property, jobs, vehicles, and local offers to audiences across the country. Listings may support local discovery and customer reach; check each platform’s location coverage, pricing, registration, and posting rules." }} />; }

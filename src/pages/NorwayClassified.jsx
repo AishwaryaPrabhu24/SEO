@@ -1,0 +1,3 @@
+import ClassifiedLocationPage from "./ClassifiedLocationPage";
+import { verifiedClassifiedSites } from "../data/norwayClassifiedSites";
+export default function NorwayClassified({ category }) { return <ClassifiedLocationPage category={category} page={{ slug:"norway-classified",name:"Norway Classified",location:"Norway",published:"January 10, 2026",pageSize:25,verifiedClassifiedSites,introduction:"Norway classified platforms can help individuals, sellers, businesses, and service providers promote products, services, property, jobs, vehicles, and local offers. Compare platform coverage and audience fit, and confirm current submission costs, registration, and review requirements before posting." }} />; }

@@ -1,6 +1,7 @@
 ﻿
 import { useEffect, useState } from "react";
 import { ArrowUp } from "lucide-react";
+import { Link } from "react-router-dom";
 
 function Footer() {
   const [showBackToTop, setShowBackToTop] = useState(false);
@@ -42,8 +43,7 @@ function Footer() {
         <div className="footer-column">
           <h3>Quick Links</h3>
           <a href="/">Home</a>
-          <a href="#categories">Categories</a>
-          <a href="#resources">SEO Resources</a>
+          <Link to="/resources">SEO Resources</Link>
           <a href="#blog">Blog</a>
           <a href="/tools/word-counter">SEO Tools</a>
         </div>
@@ -51,11 +51,11 @@ function Footer() {
         {/* SEO Resources */}
         <div className="footer-column">
           <h3>SEO Resources</h3>
-          <a href="#categories">Directory Submission</a>
-          <a href="#categories">Social Bookmarking</a>
-          <a href="#categories">Guest Posting</a>
-          <a href="#categories">Business Listing</a>
-          <a href="#categories">Profile Creation</a>
+          <Link to="/resources/bookmarking">Bookmarking</Link>
+          <Link to="/resources/directory">Directory</Link>
+          <Link to="/resources/article">Article</Link>
+          <Link to="/resources/press-release">Press Release</Link>
+          <Link to="/resources/business-listing">Business Listing</Link>
         </div>
 
         {/* Useful Links */}
@@ -63,7 +63,8 @@ function Footer() {
           <h3>Useful Links</h3>
           <a href="#about">About Us</a>
           <a href="#contact">Contact Us</a>
-          <a href="#privacy">Privacy Policy</a>
+          <Link to="/privacy-policy">Privacy Policy</Link>
+          <Link to="/advertise-with-us">Advertise With Us</Link>
           <a href="#terms">Terms & Conditions</a>
           <a href="#newsletter">Newsletter</a>
         </div>
